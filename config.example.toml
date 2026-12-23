@@ -1,0 +1,24 @@
+# Example settings. Copy to ~/.config/disk-cleanup-af/config.toml and edit.
+# A list that is empty or missing turns that part off. So does xcode_derived_data_days = 0.
+# If temp_roots is set, temp_patterns must not be empty.
+
+# Folders under your home that hold git checkouts.
+code_roots = ["~/example-projects"]
+# How many folder levels below each code root to look for checkouts.
+checkout_depth = 2
+# Delete target/ and node_modules/ after a checkout has not changed for this many days.
+idle_days = 14
+# Checkouts whose folder name matches one of these use short_idle_days instead.
+short_idle_patterns = ["*-scratch"]
+short_idle_days = 1
+
+# Old entries of yours directly inside these folders. Only names that match are deleted.
+temp_roots = ["/tmp"]
+temp_patterns = ["pytest-of-*", "tmp*"]
+temp_hours = 12
+
+# Package caches to prune with their own commands: "uv", "npm", "pnpm".
+caches = ["uv", "npm"]
+
+# macOS: delete Xcode DerivedData entries unchanged for this many days. 0 is off.
+xcode_derived_data_days = 0
