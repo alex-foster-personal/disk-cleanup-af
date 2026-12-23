@@ -4,6 +4,8 @@ disk-cleanup-af frees disk space by deleting things that tools and builds can re
 
 Started Fri 16 Oct 2026 as a private tool. This public copy was cleaned up and published, with a fresh history, on Wed 23 Dec 2026.
 
+![Asked to delete, the tool previews first, then deletes the build folders of idle projects and keeps the one a program is using and the one git tracks.](docs/demo.svg)
+
 ## Requirements
 
 - Linux or macOS
